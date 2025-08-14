@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: user-center
+
+  server:
+    port: 8080
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/ddd
+    username: root
+    password: 123456
+  #session有效时间为一天
+  session:
+    timeout: 86400
+mybatis-plus:
+      mapper-locations: classpath*:mapper/**/*.xml
+      configuration:
+        mapUnderscoreToCamelCase: true
+      global-config:
+        db-config:
+          logic-delete-field: isDelete  # 全局逻辑删除字段名
+          logic-delete-value: 1 # 逻辑已删除值。可选，默认值为 1
+          logic-not-delete-value: 0 # 逻辑未删除值。可选，默认值为 0
+
+
+#logging:
+#  level:
+#    org.springframework.beans.factory: DEBUG
+#    org.mybatis: DEBUG
+#    com.baomidou: DEBUG
+
+
+

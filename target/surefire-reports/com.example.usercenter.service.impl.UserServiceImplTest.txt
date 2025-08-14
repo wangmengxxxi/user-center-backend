@@ -1,0 +1,139 @@
+-------------------------------------------------------------------------------
+Test set: com.example.usercenter.service.impl.UserServiceImplTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 9, Skipped: 0, Time elapsed: 5.083 s <<< FAILURE! -- in com.example.usercenter.service.impl.UserServiceImplTest
+com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_PasswordMismatch -- Time elapsed: 1.065 s <<< ERROR!
+com.example.usercenter.exception.BussniesException: 密码和校验密码不一致
+	at com.example.usercenter.service.impl.UserServiceImpl.userRegister(UserServiceImpl.java:63)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.example.usercenter.service.impl.UserServiceImpl$$SpringCGLIB$$0.userRegister(<generated>)
+	at com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_PasswordMismatch(UserServiceImplTest.java:76)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_PasswordTooShort -- Time elapsed: 0.004 s <<< ERROR!
+com.example.usercenter.exception.BussniesException: 参数错误
+	at com.example.usercenter.service.impl.UserServiceImpl.userRegister(UserServiceImpl.java:59)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.example.usercenter.service.impl.UserServiceImpl$$SpringCGLIB$$0.userRegister(<generated>)
+	at com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_PasswordTooShort(UserServiceImplTest.java:69)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_Success -- Time elapsed: 0.625 s <<< ERROR!
+com.example.usercenter.exception.BussniesException: 账号已经存在
+	at com.example.usercenter.service.impl.UserServiceImpl.userRegister(UserServiceImpl.java:70)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.example.usercenter.service.impl.UserServiceImpl$$SpringCGLIB$$0.userRegister(<generated>)
+	at com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_Success(UserServiceImplTest.java:33)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_EmptyCheckPassword -- Time elapsed: 0.003 s <<< ERROR!
+com.example.usercenter.exception.BussniesException: 密码和校验密码不一致
+	at com.example.usercenter.service.impl.UserServiceImpl.userRegister(UserServiceImpl.java:63)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.example.usercenter.service.impl.UserServiceImpl$$SpringCGLIB$$0.userRegister(<generated>)
+	at com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_EmptyCheckPassword(UserServiceImplTest.java:55)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_AccountTooShort -- Time elapsed: 0.003 s <<< ERROR!
+com.example.usercenter.exception.BussniesException: 参数错误
+	at com.example.usercenter.service.impl.UserServiceImpl.userRegister(UserServiceImpl.java:55)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.example.usercenter.service.impl.UserServiceImpl$$SpringCGLIB$$0.userRegister(<generated>)
+	at com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_AccountTooShort(UserServiceImplTest.java:62)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_EmptyAccount -- Time elapsed: 0.008 s <<< ERROR!
+com.example.usercenter.exception.BussniesException: 参数错误
+	at com.example.usercenter.service.impl.UserServiceImpl.userRegister(UserServiceImpl.java:55)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.example.usercenter.service.impl.UserServiceImpl$$SpringCGLIB$$0.userRegister(<generated>)
+	at com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_EmptyAccount(UserServiceImplTest.java:41)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_EmptyPassword -- Time elapsed: 0.003 s <<< ERROR!
+com.example.usercenter.exception.BussniesException: 参数错误
+	at com.example.usercenter.service.impl.UserServiceImpl.userRegister(UserServiceImpl.java:59)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.example.usercenter.service.impl.UserServiceImpl$$SpringCGLIB$$0.userRegister(<generated>)
+	at com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_EmptyPassword(UserServiceImplTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_AccountWithSpecialChars -- Time elapsed: 0.006 s <<< ERROR!
+com.example.usercenter.exception.BussniesException: 账号已经存在
+	at com.example.usercenter.service.impl.UserServiceImpl.userRegister(UserServiceImpl.java:70)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.example.usercenter.service.impl.UserServiceImpl$$SpringCGLIB$$0.userRegister(<generated>)
+	at com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_AccountWithSpecialChars(UserServiceImplTest.java:98)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_AccountExists -- Time elapsed: 0.006 s <<< ERROR!
+com.example.usercenter.exception.BussniesException: 账号已经存在
+	at com.example.usercenter.service.impl.UserServiceImpl.userRegister(UserServiceImpl.java:70)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:713)
+	at com.example.usercenter.service.impl.UserServiceImpl$$SpringCGLIB$$0.userRegister(<generated>)
+	at com.example.usercenter.service.impl.UserServiceImplTest.testUserRegister_AccountExists(UserServiceImplTest.java:91)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
